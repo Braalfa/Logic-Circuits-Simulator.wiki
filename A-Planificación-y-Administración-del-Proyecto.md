@@ -1,4 +1,4 @@
-# Lista de Features y Historias de Usuario
+# Lista de Features e Historias de Usuario
 
 ## Historias de Usuario en Orden de Criticalidad
 
