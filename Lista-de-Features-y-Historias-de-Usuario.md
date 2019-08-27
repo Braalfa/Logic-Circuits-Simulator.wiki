@@ -21,10 +21,13 @@
 ## Features
 
 # Edición y Creación de circuitos lógicos
+
 1,2,4,5,8
 
 #Almacenamiento y Recuperación de circuitos lógicos
+
 6,7
 
 #GUI
+
 3
