@@ -24,10 +24,9 @@
 
 1,2,4,5,8
 
-###Almacenamiento y Recuperación de circuitos lógicos
+### Almacenamiento y Recuperación de circuitos lógicos
 
 6,7
 
-###GUI
-
+### GUI
 3
