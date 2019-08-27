@@ -1,1 +1,1 @@
-Welcome to the Proyecto-1-Datos-1 wiki!
+Este es un proyecto para el curso de Algoritmos y Estructuras de Datos I
