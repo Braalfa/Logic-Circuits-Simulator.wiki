@@ -47,7 +47,7 @@
 
 - Implementar el almacenamiento y recuperación de circuitos guardados: 7,8
 
-## Descomposición de cada historia de usuario en tareas
+# Descomposición de cada historia de usuario en tareas
 
 1-Yo como usuario quiero simular circuitos lógicos con el fin de facilitar mi trabajo
 
