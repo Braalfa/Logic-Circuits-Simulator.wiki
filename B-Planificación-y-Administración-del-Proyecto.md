@@ -31,7 +31,7 @@
 7,8
 
 ### GUI
-4
+2,4,5,6,8,9
 
 # Plan de iteraciones
 
