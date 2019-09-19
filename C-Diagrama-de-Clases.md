@@ -1,1 +1,1 @@
-![Diagrama de Clases](https://ibb.co/d4LjpVq)
+![Diagrama de Clases](http://www.auplod.com/u/opdaulbb0d0.png)
