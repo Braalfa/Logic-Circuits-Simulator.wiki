@@ -15,7 +15,7 @@
 
 * En este caso se crea una matriz que representa la tabla de verdad, con valores booleanos. 
 * Se llena la tabla de verdad con todas las posibles combinaciones de entradas (los inputs libres se obtienen mediante el algoritmo de recorrimiento). Las posibles combinaciones se calculan mediante el uso de ciclos dobles for que se encargan de poner en la tabla de verdad 1 s y 0 s en las entradas de manera que la primera entrada(columna) tiene en la tabla de verdad la mitad de sus valores(filas) en 0 s y la mitad en 1 s; la segunda tiene un cuarto en 0 s, un cuarto en 1 s, un cuarto en 0 s y otro cuarto en 1 s y así hacia adelante. La cantidad de valores (filas) por cada entrada es igual a 2 elevado a la cantidad de entradas.
-* Luego para cada combinación de entradas (una linea en la matriz es una combinación), se calcula el output del circuito y se escribe en la matriz de tabla de verdad, para cada output libre. Esto se repite para todas las lineas de la matriz.
+* Luego para cada combinación de entradas (una linea en la matriz es una combinación), se calcula el output del circuito y se escribe el output en la matriz de tabla de verdad para cada OutputTag. Esto se repite para todas las lineas de la matriz.
 * Finalmente se crea una matriz de String que sea igual a la anterior, pero incorpora el nombre de cada entrada o salida en la primera fila.
 
 ### Algoritmo de recorrimiento de lista simplemente enlazada
@@ -27,8 +27,8 @@
 * Este algoritmo funciona de la siguiente manera:
 
 1. Se intentan conectar los Tags con una línea horizontal o vertical, si lo logra termina el algoritmo, en otro caso continua al paso 2.
-2. Si lo anterior no es posible entonces se intenta conectar mediante 2 lineas, para la primera se intenta iterativamente todos los valores posibles de longitud, para averiguar si a partir de alguno de estos se puede crear otra linea recta hacia el tagfinal. Si lográ encontrar una combinación favorable, aquí termina el algoritmo.
-3. En este caso se intenta conectar iterativamente con 3 lineas, si falla con 4, si falla con 5 y así sucesivamente.
+2. Si lo anterior no es posible entonces se intenta conectar mediante 2 lineas, para la primera se intenta iterativamente todos los valores posibles de longitud para averiguar si a partir de alguno de estos se puede crear otra linea recta hacia el tag final. Si logra encontrar una combinación favorable, aquí termina el algoritmo.
+3. Si el algoritmo no ha terminado se intenta conectar iterativamente con 3 lineas, si falla con 4, si falla con 5 y así sucesivamente.
 
 * Este algoritmo toma como incorrectas las lineas que atraviesan a los componentes inicial y final, se intentó implementar que evitara a todos los componentes pero dada la complejidad temporal de este algoritmo los tiempos de ejecución eran excesivamente altos. 
 
