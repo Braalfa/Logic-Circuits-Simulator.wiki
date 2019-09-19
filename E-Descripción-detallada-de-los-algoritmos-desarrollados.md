@@ -3,7 +3,7 @@
 * En la clase SuperTree este algoritmo se usó multiples veces, en diferentes implementaciones, para recorrer la lista.
 * Consiste en: 
 
-1. Para cada NodoComponente perteneciente a la lista de NodoComponentes cuyos componentes no tienen conexiones en el output, se recorre hacia atrás como se explica en la parte 2.
+1. Para cada componente perteneciente a la lista de componentes sin conexiones en el output, se recorre hacia atrás como se explica en la parte 2.
 2. Para recorrer todos los hijos de un componente, se verifica si este componente tiene hijo izquierdo y se llama recursivamente a esta misma función para que recorra todos los hijos del hijo izquierdo. Luego se hace lo mismo con el hijo derecho. Si no tiene hijo izquierdo o hijo derecho no se puede avanzar más en esa dirección, si no tiene hijos de ningún tipo hasta aquí llega la recursión y empieza a devolver los valores calculados, si es que se buscaba calcular u obtener algo (dependiendo de cual de las multiples implementaciones sea).
 3. Finalmente se habrán recorrido todos los nodos, lo cual funciona para alterar los valores de estos, obtener un nodo particular, obtener información de todos o algunos nodos, entre otras funciones.
 
