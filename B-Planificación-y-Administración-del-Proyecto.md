@@ -87,7 +87,6 @@
 
 8-Yo como usuario quiero poder seleccionar los circuitos guardados con el fin de continuar mi trabajo
 
-- Implementar un botón de importación de circuitos en la interfaz
 - Implementar una manera de cargar los circuitos guardados al programa.
 
 9-Yo como usuario quiero poder mover los componentes con el fin de ordenar el circuito para entenderlo mejor
