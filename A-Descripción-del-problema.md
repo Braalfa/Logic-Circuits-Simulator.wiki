@@ -6,5 +6,5 @@ Los componentes se podrán conectar entre si por medio de cables, y el usuario d
 
 La información relacionada con el orden en que se conectan los componentes se almacenará en una lista; por otro lado, el usuario podrá guardar sus circuitos lógicos.
 
-Este es un proyecto para el curso de Algoritmos y Estructuras de Datos I, realizado por Brayan Alfsro González.
+Este es un proyecto para el curso de Algoritmos y Estructuras de Datos I, realizado por Brayan Alfaro González.
 
