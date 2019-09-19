@@ -1,6 +1,6 @@
 ### Lista simplemente enlazada
 
-* Se implementó una lista simplemente enlazada, la cual se creo de manera genérica para poder almacenar el tipo de dato que sea necesario. Esta lista consiste en una serie de nodos enlazados mediante un puntero, la lista contiene el puntero al primer elemento.
+* Se implementó una lista simplemente enlazada, la cual se creó de manera genérica para poder almacenar el tipo de dato que sea necesario. Esta lista consiste en una serie de nodos enlazados mediante un puntero, la lista contiene el puntero al primer elemento.
 * Los métodos más importantes de esta lista son los siguiente:
 
 1. addEnd(T element): Agrega el elemento element al final de la lista.
