@@ -2,7 +2,7 @@
 
 ## Historias de Usuario en Orden de Criticalidad
 
-1-Yo como usuario quiero simular circuitos lógicos con el fin de facilitar mi trabajo
+1-Yo como usuario quiero simular circuitos lógicos, y ver su tabla de verdad, con el fin de facilitar mi trabajo
 
 2-Yo como usuario quiero agregar componentes con el fin de crear mi circuito lógico
 
