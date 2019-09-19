@@ -9,7 +9,7 @@
 
 ### Algoritmo de calculo de resultados finales en el SuperTree
 
-* Se usa el algoritmo de recorrimiento para que cada componente calcule su salida y que el componente siguiente la use para calcular la suya. Al final todos los componentes tienen su salida calculada, por lo cual es suficiente recorrer la lista de Nodos sin output conectado para obtener de allí los resultados finales.
+* Se usa el algoritmo de recorrimiento para que cada componente calcule su salida y que el componente siguiente la use para calcular la suya. Al final todos los componentes tienen su salida calculada, por lo cual es suficiente recorrer la lista de nodos sin output conectado para obtener de allí los resultados finales.
 
 ### Algoritmo de calculo de tabla de verdad
 
