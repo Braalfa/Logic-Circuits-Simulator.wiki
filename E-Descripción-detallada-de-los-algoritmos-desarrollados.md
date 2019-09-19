@@ -20,7 +20,7 @@
 
 ### Algoritmo de recorrimiento de lista simplemente enlazada
 
-*En este caso, la lista se recorre accediendo al siguiente nodo repetidamente, hasta que ya no hallan más nodos o se halla llegado al nodo que se quería obtener
+* En este caso, la lista se recorre accediendo al siguiente nodo repetidamente, hasta que ya no hallan más nodos o se halla llegado al nodo que se quería obtener
 * Para agregar elementos al final se recorre hasta llegar al ultimo nodo, se crea un nuevo nodo y se agrega su referencia al último.
 
 ### Algoritmo de autoconexión de componentes (creación automática de líneas)
