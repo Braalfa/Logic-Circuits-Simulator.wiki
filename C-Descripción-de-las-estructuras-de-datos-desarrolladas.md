@@ -14,8 +14,8 @@
 
 ### SuperTree
 
-* Se implementó una variación de la lista enlazada, en este caso SuperTree contiene una lista de Nodos iniciales, que contienen a los componentes cuyo output no está conectado a otro componente.
-* Cada Nodo de este tipo tiene dos referencias hacia atrás, que apuntan a los Nodos de los componentes conectados con los inputs del componente. También cada nodo tiene una lista de los nodos que contienen a los componentes que se conectan con el output del componente.
+* Se implementó una variación de la lista enlazada, en este caso SuperTree, la cual contiene una lista de nodos iniciales que contienen a los componentes cuyo output no está conectado a otro componente.
+* Cada nodo de este tipo tiene dos referencias hacia atrás, que apuntan a los nodos conectados con los inputs. También, cada nodo tiene una lista de los nodos que se conectan con su output.
 * Esta lista enlazada está diseñada para recorrerse hacia atrás de manera recursiva, y de esta manera se programaron sus principales algoritmos.
 
 * Los principales métodos de esta estructura de datos son:
